@@ -7,6 +7,9 @@ This repository contains the data-processing and analysis code for an ecological
 ## Software
 Python 3.9 (pandas, numpy, geopandas, statsmodels, pymannkendall), R 4.6.0 with R-INLA 25.10.19, sf and spdep. Models were fitted by integrated nested Laplace approximation (INLA) with one thread; model comparison used the deviance information criterion (DIC) and the widely applicable information criterion (WAIC) reported by INLA.
 
+## Conventions
+No constant is added to counts, offsets, expected values or covariates (no +1 or +0.5), except in one diagnostic comparison of Moran's I with and without +0.5 (script 88X). Missing values are kept as missing; the only zero fill is for 5-year age groups above 85 years that are absent from some population tables (zero residents).
+
 ## Environment variables
 
 - `ST_REF_DATASET`: path to the reference SQLite dataset of district-year indicators (public statistics compiled by district and year)
