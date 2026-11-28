@@ -5,7 +5,7 @@ Code-only repository (version 1.0.0).
 This repository contains the data-processing and analysis code for an ecological spatio-temporal analysis of sex- and age-standardised respiratory tuberculosis mortality in 229 districts of the Republic of Korea, 2011-2024. No data, results or manuscript files are included. All inputs are publicly released aggregate statistics.
 
 ## Software
-Python 3.9 (pandas, numpy, geopandas, statsmodels, pymannkendall), R 4.x with INLA, sf and spdep.
+Python 3.9 (pandas, numpy, geopandas, statsmodels, pymannkendall), R 4.6.0 with R-INLA 25.10.19, sf and spdep. Models were fitted by integrated nested Laplace approximation (INLA) with one thread; model comparison used the deviance information criterion (DIC) and the widely applicable information criterion (WAIC) reported by INLA.
 
 ## Environment variables
 
